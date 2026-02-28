@@ -1,0 +1,228 @@
+{
+  "company": {
+    "name": "Coral 3DCP",
+    "fullName": "Coral Construction Technologies",
+    "tagline": "Global 3DCP Ecosystem",
+    "subtagline": "The Future of Industrialized Construction",
+    "description": "Coral is a global leader in 3D concrete printing (3DCP) technology, providing end-to-end solutions for the construction industry — from robotic printers and material systems to architectural design and full construction automation.",
+    "headquarters": "Prague, Czech Republic, Europe",
+    "contact": {
+      "phone": "+420 739 665 205",
+      "whatsapp": "+420 739 665 205",
+      "email": "sales@coral3dcp.com",
+      "website": "https://www.coral3dcp.com"
+    }
+  },
+
+  "hero": {
+    "headline": "The Future of Industrialized Construction",
+    "subheadline": "3D Concrete Printing Technology for the World",
+    "cta": "Explore Our Ecosystem"
+  },
+
+  "ecosystem": {
+    "title": "Coral Construction Technologies Ecosystem",
+    "description": "A complete end-to-end ecosystem for 3D concrete printing — hardware, services, design, and automation.",
+    "pillars": [
+      {
+        "id": "robotic-printer",
+        "title": "Robotic Concrete Printer",
+        "subtitle": "Sales & Leasing",
+        "description": "Industry-leading robotic concrete printers available for purchase or leasing. Designed for on-site and off-site production of 3D printed concrete structures.",
+        "icon": "printer"
+      },
+      {
+        "id": "3dcp-service",
+        "title": "3D Concrete Printing",
+        "subtitle": "Available as a Service",
+        "description": "Full 3D concrete printing service — bring your project to life without owning the hardware. Coral operates the equipment and delivers the printed structure.",
+        "icon": "service"
+      },
+      {
+        "id": "coral-architects",
+        "title": "Coral Architects",
+        "subtitle": "3DCP Design & Engineering",
+        "description": "Specialized architectural and engineering design services tailored for 3D concrete printing. From concept to print-ready models.",
+        "icon": "architecture"
+      },
+      {
+        "id": "construction-automation",
+        "title": "Construction Automation",
+        "subtitle": "System Integration",
+        "description": "Full construction automation solutions — integrating robotic systems, software, and workflows into existing construction operations.",
+        "icon": "automation"
+      }
+    ]
+  },
+
+  "products": [
+    {
+      "id": "coral-gen-26",
+      "name": "Coral GEN 26",
+      "category": "Robotic Concrete Printer",
+      "description": "The Coral GEN 26 is Coral's flagship robotic 3D concrete printer. Built for large-scale construction projects, it delivers precise, layer-by-layer concrete extrusion for walls, structures, and custom architectural elements.",
+      "features": [
+        "Large-scale printing capability",
+        "Robotic arm precision",
+        "On-site deployment ready",
+        "Compatible with Coral Mobile Batching Plant",
+        "Hardening accelerator system for 3DCP"
+      ],
+      "useCases": [
+        "Residential construction",
+        "Commercial buildings",
+        "Infrastructure elements",
+        "Modular housing",
+        "Custom architectural structures"
+      ]
+    },
+    {
+      "id": "coral-mobile-batching",
+      "name": "Coral Mobile Batching Plant",
+      "category": "Material System",
+      "tagline": "For Your Output to Stay Consistent",
+      "description": "On-site concrete production system for continuous printing. Reduces trucking and downtime. Provides reliable material flow for stable layer quality, tuned to local cement, aggregates, and admixtures.",
+      "components": [
+        "Fine Aggregate Hopper",
+        "Coarse Aggregate Hopper",
+        "Silo for SCMs (Supplementary Cementitious Materials)",
+        "Silo for Cement",
+        "Chemical Admixtures Storage",
+        "Hardening Accelerator for 3DCP"
+      ],
+      "benefits": [
+        "Continuous on-site concrete production",
+        "Less trucking and logistics cost",
+        "Less downtime on site",
+        "Reliable material flow for stable layer quality",
+        "Tuned to local cement, aggregates, and admixtures"
+      ]
+    }
+  ],
+
+  "technology": {
+    "title": "3D Concrete Printing Technology",
+    "headline": "On-Site and Off-Site Modular Manufacturing",
+    "description": "3D printing is transforming the construction industry by enabling automated processes and mass customization. It offers modular, on-site housing production that minimizes waste and increases efficiency. Modular homes can be printed in sections and assembled on site, resulting in faster construction times and reduced transportation costs.",
+    "advantages": [
+      {
+        "title": "Speed",
+        "description": "Print one house in one day. Crane assembly in 1 day. Drastically reduced construction timelines."
+      },
+      {
+        "title": "Cost Efficiency",
+        "description": "Lower labor costs, reduced material waste, and streamlined logistics result in significant savings."
+      },
+      {
+        "title": "Sustainability",
+        "description": "Reduced waste, optimized material use, and lower carbon footprint compared to traditional construction."
+      },
+      {
+        "title": "Design Freedom",
+        "description": "Complex geometries, custom shapes, and architectural freedom not possible with traditional formwork."
+      },
+      {
+        "title": "Modular Production",
+        "description": "Both on-site and off-site modular manufacturing. Printed sections can be transported and assembled."
+      },
+      {
+        "title": "Automation",
+        "description": "Robotic production line for doors, windows, and structural elements. Automated warehouse and forklift manipulation."
+      }
+    ],
+    "process": [
+      {
+        "step": 1,
+        "name": "Baseplate Preparation",
+        "duration": "3 weeks",
+        "description": "Site preparation and baseplate installation."
+      },
+      {
+        "step": 2,
+        "name": "Production",
+        "duration": "One house per day",
+        "description": "On-site module printing with local concrete and mobile concrete production or mix."
+      },
+      {
+        "step": 3,
+        "name": "Storage",
+        "duration": "Concrete aging 2 days",
+        "description": "Modules stored for concrete curing and aging."
+      },
+      {
+        "step": 4,
+        "name": "Manipulation",
+        "description": "Forklift manipulation of printed modules."
+      },
+      {
+        "step": 5,
+        "name": "Crane Assembly",
+        "duration": "1 day",
+        "description": "Rapid crane assembly of pre-printed modules."
+      },
+      {
+        "step": 6,
+        "name": "Finishing",
+        "duration": "One week",
+        "description": "Final finishing works including mobile roof and doors/windows robotic production line."
+      }
+    ]
+  },
+
+  "values": {
+    "headline": "Our Values",
+    "subheadline": "A Culture Built for Delivery Certainty",
+    "description": "Our values are not empty words on the boardroom wall. They define our daily decisions. 96% of our team members think they are important to how we operate and 95% of our team members can name them. We are Value-driven.",
+    "items": [
+      {
+        "id": "team",
+        "name": "Team",
+        "tagline": "\"We\" are ICE",
+        "description": "We work as one team, supporting each other to deliver exceptional results."
+      },
+      {
+        "id": "integrity",
+        "name": "Integrity",
+        "tagline": "Fair and balanced",
+        "description": "We act with honesty and fairness in all that we do."
+      },
+      {
+        "id": "professionalism",
+        "name": "Professionalism",
+        "tagline": "Doing the right things correctly",
+        "description": "We maintain the highest standards in our work and our relationships."
+      },
+      {
+        "id": "flexibility",
+        "name": "Flexibility",
+        "tagline": "Readiness to adapt",
+        "description": "We embrace change and adapt quickly to new challenges and opportunities."
+      },
+      {
+        "id": "fun",
+        "name": "Fun",
+        "tagline": "Working with a smile",
+        "description": "We believe great work and great culture go hand in hand."
+      }
+    ]
+  },
+
+  "navigation": [
+    { "label": "Home", "href": "/" },
+    { "label": "Technology", "href": "/technology" },
+    { "label": "Products", "href": "/products" },
+    { "label": "Ecosystem", "href": "/ecosystem" },
+    { "label": "Projects", "href": "/projects" },
+    { "label": "About", "href": "/about" },
+    { "label": "Contact", "href": "/contact" }
+  ],
+
+  "branding": {
+    "primaryColor": "#E8401C",
+    "secondaryColor": "#1A1A1A",
+    "accentColor": "#F5F5F5",
+    "fontPrimary": "sans-serif",
+    "logoText": "CORAL",
+    "logoSubtext": "3DCP"
+  }
+}

@@ -1,0 +1,31 @@
+# Project context
+
+This is a Next.js project using:
+- TypeScript
+- Tailwind CSS
+- GSAP (+ @gsap/react)
+- Framer Motion
+- three
+- @react-three/fiber
+- @react-three/drei
+- @react-three/postprocessing
+- postprocessing
+- lenis
+- lottie-react
+- lucide-react
+
+## Rules
+- Prefer modern, premium, cinematic web design.
+- Use "use client" in any component that uses GSAP, Framer Motion, Lenis, R3F, canvas, hooks, or browser APIs.
+- Keep layout modular and production-ready.
+- Use Tailwind for styling wherever possible.
+- Put reusable UI into /components.
+- Put 3D scene logic into /components/three.
+- Focus on performance: dynamic import heavy sections if useful, avoid unnecessary re-renders, optimize animation usage.
+- Output full file contents with exact file paths when creating or editing files.
+
+## Design direction
+- Visually premium, futuristic, cinematic, immersive.
+- Strong depth, contrast, motion hierarchy, smooth scrolling, and elegant transitions.
+- Use inspiration from high-end interactive studios, but do not copy layouts or code directly.
+- The website must remain clear, conversion-oriented, and readable.
